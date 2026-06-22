@@ -1,134 +1,135 @@
-# 🪑 CodesRaft Furniture Selling E-Commerce Frontend
+# 🪑 CodesRaft — Premium Furniture E-Commerce Frontend
 
-A premium, modern, and highly interactive furniture e-commerce web application built using **React 19**, **Vite**, **Tailwind CSS v4**, and **Framer Motion**. Featuring a sleek design, smooth micro-animations, and full-featured shopping capabilities from catalogs to dynamic checkout.
-
----
-
-## ✨ Features
-
-- **📱 Fully Responsive Design:** Optimised for desktop, tablet, and mobile viewing with responsive navigation.
-- **✨ Smooth Motion & Animations:** Powered by `framer-motion` for page transitions, hover states, and micro-interactions.
-- **🔍 Advanced Search & Filter:** Dynamic product browsing, categories, search queries, and sorting.
-- **🛍️ Complete Cart Management:** Live calculations, add/remove, quantity adjustment, and persistency hooks.
-- **💳 Interactive Checkout:** Multi-step order details, user forms, and validation.
-- **⚡ Lightning-Fast Performance:** Built on Vite 6 with Tailwind CSS v4's ultra-fast CSS engine.
-- **🔔 Toast Notifications:** High-quality, non-intrusive feedback via `react-hot-toast`.
+A production-ready, highly interactive, and visually stunning furniture e-commerce web application. Built on the cutting-edge **React 19** ecosystem, **Vite 6**, **Tailwind CSS v4** (utilising its new lightning-fast Rust engine), and **Framer Motion** for fluid, native-feeling micro-interactions.
 
 ---
 
-## 🛠️ Tech Stack & Dependencies
+## 🌐 Live Demo
 
-- **Framework:** [React 19](https://react.dev/)
-- **Bundler & Build Tool:** [Vite 6](https://vitejs.dev/)
-- **Styling:** [Tailwind CSS v4](https://tailwindcss.com/)
-- **Routing:** [React Router DOM v7](https://reactrouter.com/)
-- **Icons:** [Lucide React](https://lucide.dev/)
-- **Animations:** [Framer Motion](https://www.framer.com/motion/)
-- **Notifications:** [React Hot Toast](https://react-hot-toast.com/)
-- **HTTP Client:** [Axios](https://axios-http.com/)
+Experience the live deployment, optimized for global performance and fluid UI interactions:
+👉 **[Live Application Link](https://artisanfurniture.netlify.app/)**
 
 ---
 
-## 🚀 Getting Started
+## ✨ Enterprise-Grade Features
 
-Follow these steps to run the project locally.
+* **📱 Edge-to-Edge Responsive Architecture:** Fully adaptive fluid layouts meticulously engineered for mobile, tablet, and ultra-wide desktop displays.
+* **🎭 Kinetic Motion Design:** Physics-based page transitions, micro-interactions, layout morphing, and smart scroll animations powered exclusively by `framer-motion`.
+* **🔍 Algorithmic Filtering & Dynamic Search:** High-performance client-side catalog queries featuring real-time compound filtering (by category, price range, and sorting matrices).
+* **🛍️ Atomic Cart Architecture:** Atomic state management for live cart computations, item increments, absolute totals, and persistent local caching hooks.
+* **💳 Multi-Step Checkout Funnel:** Highly intuitive, validated, multi-stage checkout pipeline designed to minimize user friction.
+* **⚡ Next-Gen Engine Compilation:** Leveraging the pure speed of Vite 6 paired with Tailwind CSS v4's CSS-first configuration and hyper-optimized build times.
+* **🔔 Non-Blocking Context Feedback:** Seamless, asynchronous action responses via localized toast notices powered by `react-hot-toast`.
+
+---
+
+## 🛠️ Tech Stack & Engineering Core
+
+| Layer | Technology | Key Advantage |
+| --- | --- | --- |
+| **UI Framework** | React 19 | Leveraging concurrent rendering capabilities & asset loading optimizations. |
+| **Build Tooling** | Vite 6 | Instant Hot Module Replacement (HMR) and optimized Rollup bundling. |
+| **Styles Engine** | Tailwind CSS v4 | Native CSS variables, modern theme syntax, and unparalleled compilation speeds. |
+| **Routing Matrix** | React Router DOM v7 | Declared decoupled client-side routing with memory-efficient layout nested trees. |
+| **Animations** | Framer Motion | Declarative, hardware-accelerated orchestration engine. |
+| **State Management** | Custom React Context | Centralized, clean data layer separating presentation from business logic. |
+| **API Client** | Axios | Configured instance wrapper with base routing capability for backend parity. |
+
+---
+
+## 🚀 Local Installation & Developer Setup
+
+Follow these streamlined instructions to clone and run the development environment locally.
 
 ### 📋 Prerequisites
 
-Ensure you have [Node.js](https://nodejs.org/) (v18.x or higher recommended) installed.
+* **Node.js:** `v18.x` or higher (Recommended: `v20+`)
+* **Package Manager:** `pnpm` is highly recommended for atomic node_modules management.
 
-### 📥 Installation & Setup
+### 📥 Getting Started
 
-1. **Clone the repository:**
-   ```bash
-   git clone <repository-url>
-   cd Furniture_Selling_Web_Frontend
-   ```
+1. **Clone the Repository:**
+```bash
+git clone https://github.com/shazid25/CodesRaft-Task.git
+cd CodesRaft-Task
 
-2. **Install dependencies:**
-   Choose your preferred package manager (we recommend `pnpm` as the lockfile is already present):
+```
 
-   *Using pnpm:*
-   ```bash
-   pnpm install
-   ```
 
-   *Using npm:*
-   ```bash
-   npm install
-   ```
+2. **Install Dependencies:**
+Using the optimized lockfile configuration:
+```bash
+pnpm install
+# Alternative fallback environments:
+# npm install  |  yarn install
 
-   *Using yarn:*
-   ```bash
-   yarn install
-   ```
+```
 
-3. **Start the Development Server:**
-   ```bash
-   pnpm dev
-   # or
-   npm run dev
-   # or
-   yarn dev
-   ```
 
-   The local server will start, typically at `http://localhost:5173`. Open this URL in your web browser.
+3. **Boot the Local Micro-Server:**
+```bash
+pnpm dev
 
-4. **Build for Production:**
-   ```bash
-   pnpm build
-   # or
-   npm run build
-   ```
+```
+
+
+Your application will immediately spin up on a local network node, typically at `http://localhost:5173`.
+4. **Production Compilation:**
+Compile and minify your assets into a production-ready static build bundle inside the `/dist` directory:
+```bash
+pnpm build
+
+```
+
+
 
 ---
 
-## 📂 Project Structure
+## 📂 Architecture & Component Topology
 
 ```text
-Furniture_Selling_Web_Frontend/
-├── public/                 # Static assets
+FURNITURE_SELLING_WEB_FRONTEND/
+├── public/                  # Pure static assets & manifest configurations
 ├── src/
-│   ├── assets/             # Images, logos, and global styles
-│   ├── components/         # Reusable UI components
-│   │   ├── Navbar.jsx      # Navigation bar with search & cart indicator
-│   │   ├── Footer.jsx      # Page footer with links & newsletter signup
-│   │   ├── Hero.jsx        # Landing hero banner with call-to-actions
-│   │   ├── ProductCard.jsx # Reusable product display card
-│   │   └── ...             # Other specific UI components
+│   ├── assets/              # Compressed SVG iconography, branding logos, and base layers
+│   ├── components/          # Pure presentational & smart reusable UI blocks
+│   │   ├── Navbar.jsx       # Global responsive header featuring persistent action tokens
+│   │   ├── Footer.jsx       # Global informational layout with declarative newsletter inputs
+│   │   ├── Hero.jsx         # Contextual storefront landing presentation 
+│   │   └── ProductCard.jsx  # Individual modular catalog card using layout-id animations
 │   ├── context/
-│   │   └── AppContext.jsx  # Global state (Cart, Search, Products Catalog)
+│   │   └── AppContext.jsx   # Global application engine (Cart mutation, global search state)
 │   ├── data/
-│   │   ├── products.js     # Furniture product mock database
-│   │   └── reviews.js      # Customer reviews and testimonial data
-│   ├── pages/
-│   │   ├── Home.jsx        # Homepage with multiple featured sections
-│   │   ├── Products.jsx    # Complete category list & catalog grid
-│   │   ├── SingleProduct.jsx # Detail page with image gallery
-│   │   ├── Cart.jsx        # Line-item shopping cart manager
-│   │   └── Checkout.jsx    # Checkout flow and confirmation
-│   ├── App.jsx             # Main router and page layout assembly
-│   ├── index.css           # Custom CSS utilities & Tailwind imports
-│   └── main.jsx            # React root mount entrypoint
-├── index.html              # Core HTML structure
-├── package.json            # Scripts & project dependencies
-├── tailwind.config.js      # Tailwind configuration (if applicable)
-└── vite.config.js          # Vite build plugin definitions
+│   │   ├── products.js      # Formatted schema for product mock documents
+│   │   └── reviews.js       # Customer assessment dataset structured for slides
+│   ├── pages/               # Routed high-level screen configurations
+│   │   ├── Home.jsx         # Component composition for storefront overview
+│   │   ├── Products.jsx     # Complex state grid for product catalog arrays
+│   │   ├── SingleProduct.jsx# Deep isolation detail routing with isolated gallery scopes
+│   │   ├── Cart.jsx         # Line-item calculation and quantity dispatch managers
+│   │   └── Checkout.jsx     # Multi-phase transaction step pipelines
+│   ├── App.jsx              # Application router registry & global configuration shell
+│   ├── index.css            # Tailwind directive inputs & custom keyframe overrides
+│   └── main.jsx             # React Virtual DOM root mounting entrypoint
+├── index.html               # Main application template node
+├── package.json             # Manifest configurations, dependencies scripts
+└── vite.config.js           # Build pipeline modifiers & Tailwind compiler integration
+
 ```
 
 ---
 
-## 📜 Available Scripts
+## 📜 Continuous Delivery & Available Scripts
 
-In the project directory, you can run:
+The project pipeline exposes standard script entries for orchestration:
 
-*   `pnpm dev` - Runs the app in development mode.
-*   `pnpm build` - Builds the app for production in the `dist` folder.
-*   `pnpm lint` - Runs ESLint to check for code issues.
-*   `pnpm preview` - Locally previews the production build.
+* `pnpm dev` — Spawns the local development runtime using Vite's fast server instance.
+* `pnpm build` — Compiles optimized production chunks using Rollup tree-shaking methodologies.
+* `pnpm lint` — Static code analysis check execution using strict ESLint rulesets.
+* `pnpm preview` — Spawns a local node server to test distribution output prior to live deployment stages.
 
 ---
 
-## 🎨 Theme & Styling
+## 🎨 Design Systems & Theme Compilation
 
-This project utilizes **Tailwind CSS v4** featuring the `@tailwindcss/vite` plugin. Custom styling variables, responsive breakpoints, and keyframe animations are integrated inside `src/index.css`.
+This storefront utilizes the modern features of **Tailwind CSS v4** paired with the official `@tailwindcss/vite` plugin. The design system completely removes legacy JavaScript configuration files, handling design tokens via vanilla CSS properties inside `src/index.css` for instant build times and clean maintainability.

@@ -25,7 +25,7 @@ const Hero = () => {
           >
             <span className="w-2 h-2 bg-accent rounded-full animate-pulse" />
             <span className="text-white/80 text-sm font-medium tracking-wide">
-              New Collection 2025
+              New Collection 2026
             </span>
           </motion.div>
 
