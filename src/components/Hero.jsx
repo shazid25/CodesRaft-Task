@@ -98,33 +98,7 @@ const Hero = () => {
         </div>
       </div>
 
-      <motion.div
-        initial={{ opacity: 0, scale: 0.9 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 1, delay: 0.5 }}
-        className="hidden lg:block absolute right-0 top-1/2 -translate-y-1/2 w-[45%] h-[70%]"
-      >
-        <div className="relative w-full h-full">
-          <div className="absolute top-0 right-12 w-[65%] h-[75%] rounded-sm overflow-hidden shadow-2xl">
-            <img
-              src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80"
-              alt="Modern sofa"
-              className="w-full h-full object-cover"
-            />
-          </div>
-          <motion.div
-            animate={{ y: [0, -10, 0] }}
-            transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute bottom-0 left-0 w-[50%] h-[50%] rounded-sm overflow-hidden shadow-2xl border-4 border-white/10"
-          >
-            <img
-              src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=800&q=80"
-              alt="Designer chair"
-              className="w-full h-full object-cover"
-            />
-          </motion.div>
-        </div>
-      </motion.div>
+      
     </section>
   );
 };
